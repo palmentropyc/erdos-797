@@ -1,0 +1,29 @@
+control C_7                  vertices  7  maximum degree  2  a =  3  expected  3  degree+1 =  3  ok
+control K_6                  vertices  6  maximum degree  5  a =  6  expected  6  degree+1 =  6  ok
+control K_{3,3}              vertices  6  maximum degree  3  a =  4  expected  4  degree+1 =  4  ok
+control octahedron           vertices  6  maximum degree  4  a =  5  expected  5  degree+1 =  5  ok
+control cube                 vertices  8  maximum degree  3  a =  4  expected  4  degree+1 =  4  ok
+McGee graph complement       vertices 24  maximum degree 20  a = 22  expected 22  degree+1 = 21  ok
+C_6^1 complement (5k+1)      vertices  6  maximum degree  3  a =  3  expected  3  degree+1 =  4  ok
+C_11^2 complement (5k+1)     vertices 11  maximum degree  6  a =  7  expected  7  degree+1 =  7  ok
+C_16^3 complement (5k+1)     vertices 16  maximum degree  9  a = 11  expected 11  degree+1 = 10  ok
+C_21^4 complement (5k+1)     vertices 21  maximum degree 12  a = 15  expected 15  degree+1 = 13  ok
+C_7^1 complement             vertices  7  maximum degree  4  a =  5  expected  5  degree+1 =  5  ok
+C_8^1 complement             vertices  8  maximum degree  5  a =  6  expected  6  degree+1 =  6  ok
+C_9^1 complement             vertices  9  maximum degree  6  a =  7  expected  7  degree+1 =  7  ok
+C_10^1 complement            vertices 10  maximum degree  7  a =  8  expected  8  degree+1 =  8  ok
+C_11^1 complement            vertices 11  maximum degree  8  a =  9  expected  9  degree+1 =  9  ok
+C_12^1 complement            vertices 12  maximum degree  9  a = 10  expected 10  degree+1 = 10  ok
+C_13^1 complement            vertices 13  maximum degree 10  a = 11  expected 11  degree+1 = 11  ok
+C_14^1 complement            vertices 14  maximum degree 11  a = 12  expected 12  degree+1 = 12  ok
+C_12^2 complement            vertices 12  maximum degree  7  a =  9  expected  9  degree+1 =  8  ok
+C_13^2 complement            vertices 13  maximum degree  8  a = 10  expected 10  degree+1 =  9  ok
+C_14^2 complement            vertices 14  maximum degree  9  a = 11  expected 11  degree+1 = 10  ok
+C_15^2 complement            vertices 15  maximum degree 10  a = 12  expected 12  degree+1 = 11  ok
+C_16^2 complement            vertices 16  maximum degree 11  a = 13  expected 13  degree+1 = 12  ok
+C_17^2 complement            vertices 17  maximum degree 12  a = 14  expected 14  degree+1 = 13  ok
+C_18^2 complement            vertices 18  maximum degree 13  a = 15  expected 15  degree+1 = 14  ok
+C_17^3 complement            vertices 17  maximum degree 10  a = 13  expected 13  degree+1 = 11  ok
+C_18^3 complement            vertices 18  maximum degree 11  a = 14  expected 14  degree+1 = 12  ok
+C_22^4 complement            vertices 22  maximum degree 13  a = 17  expected 17  degree+1 = 14  ok
+verify: OK

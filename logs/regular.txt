@@ -1,0 +1,32 @@
+Runs on rented Linux machines on 28 December 2026, generator: geng of nauty.
+
+Output of regular.sh, first case, as published:
+6-regular, 13 vertices: graphs 367860, without an acyclic 7-colouring 0
+
+Second case, run by hand with the same program in four parts (geng -q -d5 -D5 14 i/4 | regular 6, i = 0..3), not through regular.sh:
+graphs 797061, without an acyclic 6-colouring 0
+graphs 1181505, without an acyclic 6-colouring 0
+graphs 711627, without an acyclic 6-colouring 0
+graphs 769193, without an acyclic 6-colouring 0
+sum: 3459386 graphs
+
+Third case (6-regular, 14 vertices; the case that "regular.sh long" repeats in one part), run by hand with the same program in four parts:
+
+All 6-regular graphs on 14 vertices, run on 28 December 2026 on a rented Linux machine, 05:04 to 05:32 UTC, four parts in parallel (nice 19).
+
+Command, i = 0, 1, 2, 3:
+  geng -q -d6 -D6 14 i/4 | ./regular 7
+Generator: geng of nauty 2.8.6 (Debian package 2.8.6+ds-2; the program reports "Nauty&Traces version 2.8001 (32 bits)"). In Debian the program is called nauty-geng.
+Checker: regular.cpp of this folder, sha256 3a48a0ae126268f21cdfca67512b16a4d4c4f7b5d6f2fc78f533195f24f085fd,
+compiled with g++ 12.2.0, g++ -O3 -march=native -o regular regular.cpp
+
+Output:
+part 0: graphs 5524359, without an acyclic 7-colouring 0
+part 1: graphs 5348586, without an acyclic 7-colouring 0
+part 2: graphs 6042958, without an acyclic 7-colouring 0
+part 3: graphs 4693398, without an acyclic 7-colouring 0
+sum:    graphs 21609301
+
+Check of the number: OEIS A006822 (connected 6-regular graphs) gives 21609300 for 14 vertices. geng was run without -c, so disconnected graphs are
+included; a component of a 6-regular graph has at least 7 vertices, so the only disconnected one is two copies of K_7. 21609300 + 1 = 21609301.
+Same source for 13 vertices: 367860, no disconnected ones; the run gave 367860.

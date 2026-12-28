@@ -1,0 +1,11 @@
+5-regular,  8 vertices:     3 graphs, without an acyclic 6-colouring: 0  ok
+5-regular, 10 vertices:    60 graphs, without an acyclic 6-colouring: 0  ok
+5-regular, 12 vertices:  7849 graphs, without an acyclic 6-colouring: 0  ok
+6-regular,  7 vertices:     1 graphs, without an acyclic 7-colouring: 0  ok
+6-regular,  8 vertices:     1 graphs, without an acyclic 7-colouring: 0  ok
+6-regular,  9 vertices:     4 graphs, without an acyclic 7-colouring: 0  ok
+6-regular, 10 vertices:    21 graphs, without an acyclic 7-colouring: 0  ok
+6-regular, 11 vertices:   266 graphs, without an acyclic 7-colouring: 0  ok
+6-regular, 12 vertices:  7849 graphs, without an acyclic 7-colouring: 0  ok
+7-regular, 12 vertices:  1547 graphs, without an acyclic 8-colouring: 1  ok
+small: OK

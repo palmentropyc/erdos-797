@@ -1,0 +1,13 @@
+data/r7_12.g6: no acyclic 8-colouring: KCrffr{~b}F{
+graphs 1547, without an acyclic 8-colouring 1
+data/r7_12.g6: graphs 1547, without an acyclic 9-colouring 0
+data/r5_8.g6: graphs 3, without an acyclic 6-colouring 0
+data/r5_10.g6: graphs 60, without an acyclic 6-colouring 0
+data/r5_12.g6: graphs 7849, without an acyclic 6-colouring 0
+data/r6_7.g6: graphs 1, without an acyclic 7-colouring 0
+data/r6_8.g6: graphs 1, without an acyclic 7-colouring 0
+data/r6_9.g6: graphs 4, without an acyclic 7-colouring 0
+data/r6_10.g6: graphs 21, without an acyclic 7-colouring 0
+data/r6_11.g6: graphs 266, without an acyclic 7-colouring 0
+data/r6_12.g6: graphs 7849, without an acyclic 7-colouring 0
+cross-check: OK
