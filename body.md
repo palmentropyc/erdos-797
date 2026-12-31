@@ -11,8 +11,8 @@
 **Known.**
 - Grünbaum (Israel J. Math. 14, 1973) proved the conjecture for d ≤ 3, Burstein (1979) and Kostochka for d = 4. We quote this from Kostochka and Stocker (2011).
 - Erdős (reported by Albertson and Berman, 1976) proved f(d) = Ω(d^{4/3−ε}). This bound and the one of 1991 are of larger order than ours for large d. The proof of 1991 is probabilistic, and its authors write that they have no explicit construction of graphs with a(G) ≫ Δ(G); our graphs are explicit but reach only about 4d/3. We found no source that names a value of d for which the conjecture fails.
-- Kostochka and Stocker (Ars Math. Contemp. 4, 2011) proved f(5) ≤ 7 and wrote: "We do not know whether a(5) is 7 or 6, and do not have a strong opinion about it."
-- A paper of 2021 on maximum degree 7 (Graphs and Combinatorics, doi 10.1007/s00373-020-02254-w) proves f(7) ≤ 12. Its zbMATH review says of the conjecture: "Up to now, this conjecture has been proven for Δ ≤ 4." So now 9 ≤ f(7) ≤ 12.
+- Kostochka and Stocker (Ars Math. Contemp. 4, 2011) proved f(5) ≤ 7 and wrote: "We do not know whether a(5) is 7 or 6, and do not have a strong opinion about it." Their full text contains no explicit counterexample and names no d for which the conjecture fails.
+- A paper of 2021 on maximum degree 7 (Graphs and Combinatorics, doi 10.1007/s00373-020-02254-w) proves f(7) ≤ 12, so now 9 ≤ f(7) ≤ 12. Its zbMATH review says of the conjecture: "Up to now, this conjecture has been proven for Δ ≤ 4." We could not open the paper itself.
 
 **Method.** Colour classes of G(n,k) are cliques of the power of the cycle, that is, sets inside k+1 consecutive vertices. A colouring with classes Q uses n − Σ(|Q|−1) colours, so one has to show Σ(|Q|−1) ≤ k+1 over the classes with at least two vertices.
 1. Lift two classes to the integers so that some element of one is within k of some element of the other. If (second largest element of one) − (second smallest element of the other) > k, there is a two-coloured 4-cycle.
